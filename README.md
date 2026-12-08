@@ -1,3 +1,5 @@
+DEPRECATED - This repository has been archived and is no longer maintained. The code is provided for historical reference and may contain unpatched or unknown vulnerabilities. It should not be used in production systems.
+
 # EZ Mapper
 
 EZ Mapper is a proof-of-concept, work-in-progress application built with Streamlit that allows users to easily map and manipulate data columns into OECD Harmonized Template data models. It provides functionalities to merge and split columns, preview data, and download modified data and column mappings. It also allows for the creation and download of structurally accurate i6z files for the modified data.
